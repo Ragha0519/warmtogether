@@ -1,0 +1,216 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f7f9f6;
+    color: #243b35;
+    line-height: 1.6;
+}
+
+header {
+    background: #17483f;
+    color: white;
+    padding: 20px 6%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav h1 {
+    font-size: 26px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #ffd89c;
+}
+
+.hero {
+    background: linear-gradient(135deg, #dcece3, #f9e8ce);
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h2 {
+    font-size: clamp(32px, 6vw, 56px);
+    color: #17483f;
+    margin: 15px 0;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.btn, button {
+    display: inline-block;
+    background: #17483f;
+    color: white;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn:hover, button:hover {
+    background: #287463;
+    transform: translateY(-2px);
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: 45px auto;
+    padding: 20px;
+}
+
+.features article {
+    background: white;
+    padding: 35px 25px;
+    text-align: center;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px #17483f12;
+    border: 1px solid #e0e9e3;
+}
+
+.features h2 {
+    color: #17483f;
+    margin-bottom: 12px;
+}
+
+.form-section {
+    max-width: 750px;
+    margin: 40px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 5px 25px #17483f12;
+}
+
+.form-section h2 {
+    color: #17483f;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    font-weight: 600;
+}
+
+input, select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd8d0;
+    border-radius: 8px;
+    font: inherit;
+    background: #fbfcfb;
+}
+
+input:focus, select:focus {
+    outline: 2px solid #287463;
+    border-color: #287463;
+}
+
+form button {
+    margin-top: 15px;
+}
+
+#impact {
+    padding: 50px 20px;
+    background: #e0ece3;
+    text-align: center;
+}
+
+#impact h2 {
+    color: #17483f;
+    margin-bottom: 30px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.stats article {
+    background: white;
+    padding: 30px 15px;
+    border-radius: 15px;
+}
+
+.stats h3 {
+    font-size: 42px;
+    color: #17483f;
+}
+
+#matchResults {
+    max-width: 900px;
+    margin: 25px auto;
+    text-align: left;
+}
+
+footer {
+    background: #17483f;
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+    }
+
+    nav div {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero {
+        padding: 65px 15px;
+    }
+
+    .form-section {
+        margin: 20px 15px;
+        padding: 22px;
+    }
+}
