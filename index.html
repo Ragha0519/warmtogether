@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WarmTogether | Give Warmth, Share Hope</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h1>❤️ WarmTogether</h1>
+            <div>
+                <a href="#home">Home</a>
+                <a href="#donate">Donate</a>
+                <a href="#request">Request Help</a>
+                <a href="#impact">Our Impact</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <p>WINTER HACKS 2026</p>
+        <h2>Give Warmth. Share Hope.</h2>
+        <p>Connecting generous donors with communities
+           in need this winter.</p>
+        <a class="btn" href="#donate">Make a Difference</a>
+    </section>
+
+    <section class="features">
+        <article>
+            <h2>🧥 Donate</h2>
+            <p>Share blankets, sweaters and winter essentials.</p>
+        </article>
+        <article>
+            <h2>🤝 Request Help</h2>
+            <p>Connect with donors for essential winter supplies.</p>
+        </article>
+        <article>
+            <h2>🎯 Smart Matching</h2>
+            <p>Match available donations with urgent needs.</p>
+        </article>
+    </section>
+
+    <section id="donate" class="form-section">
+        <h2>Donate Winter Essentials</h2>
+        <form id="donationForm">
+            <label for="donorName">Your Name</label>
+            <input id="donorName" type="text" required>
+
+            <label for="donationItem">Select Item</label>
+            <select id="donationItem" required>
+                <option value="">Choose an item</option>
+                <option>Blanket</option>
+                <option>Sweater</option>
+                <option>Jacket</option>
+                <option>Winter Kit</option>
+            </select>
+
+            <label for="donationQuantity">Quantity</label>
+            <input id="donationQuantity" type="number"
+                   min="1" required>
+
+            <label for="donationCity">City</label>
+            <input id="donationCity" type="text" required>
+
+            <button type="submit">Submit Donation</button>
+        </form>
+    </section>
+
+    <section id="request" class="form-section">
+        <h2>Request Winter Assistance</h2>
+        <form id="requestForm">
+            <label for="requestName">Name or Organisation</label>
+            <input id="requestName" type="text" required>
+
+            <label for="requestItem">Required Item</label>
+            <select id="requestItem" required>
+                <option value="">Choose an item</option>
+                <option>Blanket</option>
+                <option>Sweater</option>
+                <option>Jacket</option>
+                <option>Winter Kit</option>
+            </select>
+
+            <label for="requestQuantity">Quantity Needed</label>
+            <input id="requestQuantity" type="number"
+                   min="1" required>
+
+            <label for="requestCity">City</label>
+            <input id="requestCity" type="text" required>
+
+            <label for="urgency">Urgency Level</label>
+            <select id="urgency">
+                <option>Normal</option>
+                <option>High</option>
+                <option>Critical</option>
+            </select>
+
+            <button type="submit">Request Assistance</button>
+        </form>
+    </section>
+
+    <section id="impact">
+        <h2>Our Community Impact</h2>
+        <div class="stats">
+            <article>
+                <h3 id="donationCount">0</h3>
+                <p>Donations</p>
+            </article>
+            <article>
+                <h3 id="requestCount">0</h3>
+                <p>Requests</p>
+            </article>
+            <article>
+                <h3 id="matchCount">0</h3>
+                <p>Successful Matches</p>
+            </article>
+        </div>
+        <div id="matchResults"></div>
+    </section>
+
+    <footer>
+        <p>WarmTogether | Winter Hacks 2026</p>
+        <p>Built with kindness. Designed for AWS integration.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
