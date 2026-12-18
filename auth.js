@@ -2,7 +2,7 @@ const domain = "https://ap-southeast-2evqmrk53m.auth.ap-southeast-2.amazoncognit
 
 const clientId = "3l2sgnorpn3qvlslmpfcdefkad";
 
-const redirectUri = "http://localhost:5500/";const redirectUri = window.location.hostname === "localhost"
+const redirectUri = window.location.hostname === "localhost"
     ? "http://localhost:5500/"
     : "https://ragha0519.github.io/warmtogether/";
 
