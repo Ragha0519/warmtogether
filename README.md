@@ -31,9 +31,17 @@ WarmTogether bridges this gap through a centralized donation and matching platfo
 **Cloud Services**
 - Amazon Cognito
 - Amazon API Gateway
-
+- AWS Lambda
+- Amazon DynamoDB
+- 
 **Deployment**
 - GitHub Pages
+- 
+## 🏗️ AWS Serverless Architecture
+
+![WarmTogether AWS Architecture](./WarmTogether-Architecture.png)
+
+WarmTogether uses a serverless architecture powered by Amazon Cognito, Amazon API Gateway, AWS Lambda and Amazon DynamoDB, with GitHub Pages hosting the frontend.
 
 ## 🧠 Smart Matching
 
