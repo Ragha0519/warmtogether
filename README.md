@@ -33,10 +33,8 @@ WarmTogether bridges this gap through a centralized donation and matching platfo
 - Amazon API Gateway
 - AWS Lambda
 - Amazon DynamoDB
-- 
 **Deployment**
 - GitHub Pages
-- 
 ## 🏗️ AWS Serverless Architecture
 
 ![WarmTogether AWS Architecture](./WarmTogether-Architecture.png)
