@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WarmTogether Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <script>
+        if (!sessionStorage.getItem("access_token")) {
+            window.location.replace("/");
+        }
+    </script>
+
+    <header class="navbar">
+        <h2>❄️ WarmTogether</h2>
+        <button onclick="signOut()">Sign Out</button>
+    </header>
+
+    <section class="hero">
+        <h1>Sharing Warmth, Changing Lives</h1>
+        <p>Connecting communities through kindness,
+           care and winter essentials.</p>
+    </section>
+<h2>🌍 Our Community Impact</h2>
+
+<div class="stats-grid">
+
+    <div class="stat-card">
+        <span>🎁</span>
+        <h2 id="totalDonations">--</h2>
+        <p>Total Donations</p>
+    </div>
+
+    <div class="stat-card">
+        <span>🤝</span>
+        <h2 id="totalRequests">--</h2>
+        <p>Help Requests</p>
+    </div>
+
+    <div class="stat-card">
+        <span>📦</span>
+        <h2 id="totalUnits">--</h2>
+        <p>Units Donated</p>
+    </div>
+
+    <div class="stat-card">
+        <span>🚨</span>
+        <h2 id="urgentRequests">--</h2>
+        <p>High Priority Requests</p>
+    </div>
+
+</div>
+    <h2>Community Support</h2>
+
+    <div class="card-grid">
+
+        <div class="feature-card">
+            <span class="emoji">🎁</span>
+            <h3>Donate Essentials</h3>
+            <p>Share blankets, jackets and winter essentials with people in need.</p>
+            <button onclick="openForm('donation')">Donate Now</button>
+        </div>
+
+        <div class="feature-card">
+            <span class="emoji">🤝</span>
+            <h3>Request Help</h3>
+            <p>Request essential supplies and receive community support.</p>
+            <button onclick="openForm('request')">Request Help</button>
+        </div>
+
+        <div class="feature-card">
+            <span class="emoji">📋</span>
+            <h3>Community Records</h3>
+            <p>Explore available donations and help requests.</p>
+            <button onclick="viewRecords()">View Records</button>
+        </div>
+
+        <div class="feature-card">
+            <span class="emoji">✨</span>
+            <h3>Smart Match</h3>
+            <p>Match donations with requests based on location, quantity and priority.</p>
+            <button onclick="smartMatch()">Find Matches</button>
+        </div>
+
+    </div>
+
+    
+<div id="urgentNeeds"></div>
+
+<div id="records"></div>
+
+
+<!-- Donation and Request Popup Form -->
+
+<div id="formModal" class="modal" style="display: none;">
+
+    <div class="modal-content">
+
+        <button type="button" class="close-modal"
+            onclick="closeForm()">&times;</button>
+
+        <h2 id="formTitle">Donate Essentials</h2>
+
+        <form id="supportForm">
+
+            <label for="formItem">Item Name</label>
+            <select id="formItem" required>
+                <option value="">Select an item</option>
+                <option value="Blanket">Blanket</option>
+                <option value="Winter Jacket">Winter Jacket</option>
+                <option value="Sweater">Sweater</option>
+                <option value="Gloves">Gloves</option>
+                <option value="Socks">Socks</option>
+            </select>
+
+            <label for="formQuantity">Quantity</label>
+            <input type="number" id="formQuantity"
+                min="1" step="1" placeholder="Enter quantity" required>
+
+            <label for="formCity">City</label>
+            <input type="text" id="formCity"
+                placeholder="Enter your city" required>
+
+            <div id="priorityGroup">
+                <label for="formPriority">Priority</label>
+                <select id="formPriority">
+                    <option value="Normal">Normal</option>
+                    <option value="High">High</option>
+                </select>
+            </div>
+
+            <button type="submit" id="formSubmit">
+                Submit
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+    <footer>
+        WarmTogether | Powered by AWS | Built for Humanity
+    </footer>
+
+    <script src="auth.js"></script>
+    <script src="api.js"></script>
+
+</body>
+</html>
