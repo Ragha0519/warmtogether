@@ -100,7 +100,7 @@ async function handleCallback() {
             tokens.access_token
         );
 
-        window.location.replace("/dashboard.html");
+        window.location.replace(redirectUri + "dashboard.html");
 
     } catch (error) {
         alert("Sign-in failed. Please try again.");
