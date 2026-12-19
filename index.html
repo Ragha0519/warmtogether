@@ -1,21 +1,248 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>WarmTogether</title>
+    <title>WarmTogether | Sharing Warmth</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #e3edf7, #f8fbff);
+            color: #103448;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            padding: 25px 6%;
+            font-size: 26px;
+            font-weight: bold;
+        }
+
+        main {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 30px;
+        }
+
+        .container {
+            display: flex;
+            width: 100%;
+            max-width: 1050px;
+            min-height: 500px;
+            background: white;
+            border-radius: 25px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(16, 52, 72, 0.15);
+        }
+
+        .hero {
+            flex: 1;
+            background: linear-gradient(145deg, #103448, #28769b);
+            color: white;
+            padding: 55px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .snowflake {
+            font-size: 75px;
+            margin-bottom: 25px;
+        }
+
+        .hero h1 {
+            font-size: 43px;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            color: #dceef8;
+            font-size: 17px;
+            line-height: 1.8;
+        }
+
+        .features {
+            margin-top: 30px;
+            line-height: 2.5;
+            font-size: 16px;
+        }
+
+        .login {
+            flex: 1;
+            padding: 55px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .tag {
+            color: #237c78;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+        }
+
+        .login h2 {
+            font-size: 34px;
+            margin-bottom: 12px;
+        }
+
+        .description {
+            color: #64748b;
+            line-height: 1.7;
+            margin-bottom: 30px;
+        }
+
+        button {
+            width: 100%;
+            padding: 16px;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+            margin-bottom: 15px;
+        }
+
+        button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+        }
+
+        .signin {
+            background: #237c78;
+            color: white;
+            border: none;
+        }
+
+        .signup {
+            background: white;
+            color: #237c78;
+            border: 2px solid #237c78;
+        }
+
+        .signout {
+            background: transparent;
+            color: #64748b;
+            border: none;
+            font-size: 14px;
+        }
+
+        .security {
+            text-align: center;
+            font-size: 13px;
+            color: #64748b;
+            margin-top: 15px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #64748b;
+            font-size: 14px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+
+            .hero, .login {
+                padding: 35px;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            main {
+                padding: 15px;
+            }
+        }
+    </style>
 </head>
+
 <body>
 
-    <h1>Welcome to WarmTogether</h1>
+    <header>
+        ❄️ WarmTogether
+    </header>
 
-    <p>Connecting communities with care and warmth.</p>
+    <main>
+        <div class="container">
 
-    <button onclick="signIn()">Sign In</button>
+            <section class="hero">
 
-    <button onclick="signUp()">Create Account</button>
+                <div class="snowflake">❄️</div>
 
-    <button onclick="signOut()">Sign Out</button>
+                <h1>Sharing Warmth,<br>Changing Lives.</h1>
+
+                <p>
+                    A little kindness can make someone's
+                    winter warmer. Together, we connect
+                    generous hearts with communities in need.
+                </p>
+
+                <div class="features">
+                    🎁 Donate Winter Essentials<br>
+                    🤝 Support Communities<br>
+                    ✨ Smart Donation Matching<br>
+                    💙 Make a Meaningful Impact
+                </div>
+
+            </section>
+
+            <section class="login">
+
+                <div class="tag">TOGETHER FOR HUMANITY</div>
+
+                <h2>Welcome Back!</h2>
+
+                <p class="description">
+                    Join our community of kindness and
+                    help create a warmer world for everyone.
+                </p>
+
+                <button class="signin" onclick="signIn()">
+                    Sign In →
+                </button>
+
+                <button class="signup" onclick="signUp()">
+                    Create an Account
+                </button>
+
+                <button class="signout" onclick="signOut()">
+                    Sign Out
+                </button>
+
+                <div class="security">
+                    🔒 Authentication powered by Amazon Cognito
+                </div>
+
+            </section>
+
+        </div>
+    </main>
+
+    <footer>
+        WarmTogether | Powered by AWS | Built for Humanity
+        <br><br>
+        Winter Hacks 2026
+    </footer>
 
     <script src="auth.js"></script>
 
