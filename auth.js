@@ -110,10 +110,14 @@ async function handleCallback() {
 function signOut() {
     sessionStorage.clear();
 
+    const logoutUri = window.location.hostname === "localhost"
+        ? redirectUri
+        : redirectUri + "logout.html";
+
     window.location.href = domain + "/logout?" +
         new URLSearchParams({
             client_id: clientId,
-            logout_uri: redirectUri
+            logout_uri: logoutUri
         });
 }
 
